@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     width="512" height="512" viewBox="0 0 512 512">
+<title>The Manager’s Matrix | App icon</title>
+<g id="Background" inkscape:label="Background">
+<path id="Rounded-Deep-Navy-Tile" fill="#0B1E2E" d="M104 0H408Q512 0 512 104V408Q512 512 408 512H104Q0 512 0 408V104Q0 0 104 0Z"/>
+</g><g id="Compass" inkscape:label="Compass" transform="translate(112 112) scale(2.40000000)">
+<g id="Interrupted-Frame" inkscape:label="Interrupted Frame">
+<path id="Northwest-Corner" fill="#F5F7FA" d="M0 0H54V8H8V54H0Z"/>
+<path id="Northeast-Corner" fill="#F5F7FA" d="M66 0H120V54H112V8H66Z"/>
+<path id="Southwest-Corner" fill="#F5F7FA" d="M0 66H8V112H54V120H0Z"/>
+<path id="Southeast-Corner" fill="#F5F7FA" d="M112 66H120V120H66V112H112Z"/>
+</g><g id="Needle" inkscape:label="Needle">
+<path id="Southwest-Point" fill="#F5F7FA" d="M15 106L48 53L68 73Z"/>
+<path id="Northeast-Point" fill="#D4A017" d="M105 15L68 73L48 53Z"/>
+</g>
+</g>
+</svg>

@@ -5,8 +5,7 @@
     "kicker": "The Podcast",
     "sub": "<strong>Short, focused leadership pieces for managers in motion.</strong> Built around the challenges modern leaders face every day, narrated with warm, cinematic storytelling and zero buzzwords.",
     "playLabel": "Play Latest Episode",
-    "browseLabel": "Browse the Archive →",
-    "coverBadge": "Strategy · Leadership"
+    "browseLabel": "Browse the Archive →"
   },
 
   "marquee": ["STRATEGY", "LEADERSHIP", "PERFORMANCE", "IMPACT"],
@@ -15,17 +14,17 @@
     "newDrops": "2×/wk"
   },
 
-  "archiveHeading": "THE <em>ARCHIVE</em>",
+  "archiveHeading": "The <em>Archive</em>",
 
   "bookTeaser": {
     "kicker": "Also available, the novel",
-    "heading": "THE STORY NO ONE TELLS YOU <em>BEFORE YOU TAKE THE ROLE.</em>",
+    "heading": "The Story No One Tells You <em>Before You Take the Role.</em>",
     "quote": "A rare book that captures what leadership actually feels like from the inside.",
     "cta": "Read About the Book →"
   },
 
   "subscribe": {
-    "heading": "WHERE TO <em>LISTEN</em>",
+    "heading": "Where to <em>Listen</em>",
     "note": "New drops every Mon & Fri",
     "links": [
       { "name": "Apple Podcasts", "url": "https://podcasts.apple.com/podcast/the-managers-matrix", "desc": "The default. Auto-downloads new episodes on iOS.", "action": "Open →" },
@@ -43,7 +42,7 @@
     "kicker": "About",
     "readingTime": "~ 5 min read",
     "heroSub": "A leadership podcast built around short, focused knowledge pieces on the challenges modern leaders face every day, created by <strong>Bernhard Grohs</strong> and narrated by <strong>Björn Grosso</strong>.",
-    "heading": "WHY THIS <em>PODCAST</em> EXISTS.",
+    "heading": "Why This <em>Podcast</em> Exists.",
     "pullQuote": "Built for managers in motion, who don't have time for buzzwords but still want to think hard about the work.",
     "meta": [
       ["Host", "Bernhard Grohs"],
@@ -98,7 +97,7 @@
     "getLabel": "Get the Book →",
     "lookInsideLabel": "Look Inside ↓",
     "quote": "A rare book that captures what leadership actually feels like from the inside.",
-    "bodyHeading": "WHAT HAPPENS WHEN THE BIGGEST TRANSFORMATION ISN'T <em>DIGITAL, BUT PERSONAL?</em>",
+    "bodyHeading": "What Happens When the Biggest Transformation Isn't <em>Digital, but Personal?</em>",
     "lead": "<em>The Manager's Matrix</em> follows an IT leader navigating the gap between how organizations talk about leadership and how it actually feels day to day.",
     "paras": [
       "Through the lens of business fiction, it explores the tensions every leader carries: between <strong>confidence and doubt</strong>, <strong>passion and restraint</strong>, <strong>vision and reality</strong>.",
@@ -119,7 +118,7 @@
       "The Executive Matrix",
       "Lessons Along the Way"
     ],
-    "ctaHeading": "READ THE STORY BEHIND <em>THE PODCAST.</em>",
+    "ctaHeading": "Read the Story Behind <em>the Podcast.</em>",
     "ctaText": "First edition. Available in print. Reach out for ordering details, review copies, or bulk requests for your leadership team.",
     "orderLabel": "Order & Enquiries →",
     "listenLabel": "Listen to the Podcast →",

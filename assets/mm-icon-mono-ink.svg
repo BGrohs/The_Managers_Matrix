@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     width="144" height="144" viewBox="0 0 144 144">
+<title>The Manager’s Matrix | Compass / mono-ink</title>
+<g id="Compass" inkscape:label="Compass" transform="translate(12 12) scale(1.00000000)">
+<g id="Interrupted-Frame" inkscape:label="Interrupted Frame">
+<path id="Northwest-Corner" fill="#0B1E2E" d="M0 0H54V8H8V54H0Z"/>
+<path id="Northeast-Corner" fill="#0B1E2E" d="M66 0H120V54H112V8H66Z"/>
+<path id="Southwest-Corner" fill="#0B1E2E" d="M0 66H8V112H54V120H0Z"/>
+<path id="Southeast-Corner" fill="#0B1E2E" d="M112 66H120V120H66V112H112Z"/>
+</g><g id="Needle" inkscape:label="Needle">
+<path id="Needle-Silhouette" fill="#0B1E2E" d="M105 15L68 73L15 106L48 53Z"/>
+</g>
+</g>
+</svg>

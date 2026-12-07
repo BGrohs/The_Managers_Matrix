@@ -1,0 +1,30 @@
+THE MANAGER’S MATRIX
+Editable SVG brand assets · approved board revision
+
+35 SVGs
+• Horizontal lockup, stacked lockup, compass icon and wordmark, each in four variants.
+• Strategy, Leadership, Performance, Impact, Podcast, Book, Tools and Processes icons, each for dark and light surfaces.
+• Rounded square app icon with its own editable background.
+• Dark-first podcast cover (3000 × 3000) and social banner (1500 × 500).
+• Dark files are intended for dark surfaces. Light files are intended for light surfaces.
+• Mono Ink uses Deep Navy alone. Mono Reverse uses Cloud alone.
+• The logos have transparent canvases. The cover and banner have a separate vector Background group.
+
+Working in Affinity
+Open an SVG as a document to edit its nodes, fills and groups, and save it in Affinity’s
+native format if needed. The supplied files are standard SVGs. Visible lettering is
+outlined as editable curves, so retyping the wording requires a new text object.
+No font files are needed or included. Component IDs and labels are stored in the SVG.
+
+Palette
+Deep Navy      #0B1E2E
+Signature Gold #D4A017
+Cloud          #F5F7FA
+Slate          #2F4A60
+Mist           #94A3B8
+
+Reference and typography
+The compass and lockups were redrawn from the approved branding board using
+Montserrat Bold and Regular. The needle uses two flat fills and the horizon
+is redrawn as flat vector silhouettes. The board’s lighting, gradients and
+photographic texture are omitted to keep the artwork flat and editable.
