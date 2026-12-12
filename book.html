@@ -25,8 +25,8 @@
   --gold-2:#EDBD48;
   --gold-deep:#D4A017;
   --cream:#F5F7FA;
-  --text-2:#94A3B8;
-  --text-3:#94A3B8;
+  --text-2:#C5D3E1;
+  --text-3:#B1C3D5;
   --line:rgba(212,160,23,.32);
   --line-2:rgba(148,163,184,.35);
   --line-3:rgba(148,163,184,.2);
@@ -54,7 +54,7 @@ a{color:inherit;text-decoration:none;}
 }
 
 /* ---------- reveal animation ---------- */
-.js .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s cubic-bezier(.2,.7,.2,1), transform .7s cubic-bezier(.2,.7,.2,1);}
+.js .reveal{opacity:0;transform:translateY(10px);transition:opacity .35s cubic-bezier(.2,.7,.2,1), transform .35s cubic-bezier(.2,.7,.2,1);}
 .js .reveal.in{opacity:1;transform:none;}
 @media (prefers-reduced-motion: reduce){
   html{scroll-behavior:auto;}
@@ -213,7 +213,7 @@ a{color:inherit;text-decoration:none;}
 .ep-body{min-width:0;}
 .ep-title{font-family:'Montserrat',system-ui,sans-serif;font-weight:800;font-size:22px;line-height:1.22;letter-spacing:-.01em;color:var(--cream);margin-bottom:8px;transition:color .2s ease;}
 .ep:hover .ep-title{color:var(--gold-2);}
-.ep-desc{font-size:14px;line-height:1.55;color:var(--text-2);max-width:64ch;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
+.ep-desc{font-size:14px;line-height:1.55;color:var(--text-2);max-width:64ch;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;}
 .ep-meta{font-family:'Montserrat',system-ui,sans-serif;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-3);text-align:right;line-height:1.9;}
 .ep-meta .dur{color:var(--gold);display:block;font-weight:500;}
 .ep-play{
@@ -403,7 +403,7 @@ footer a:hover{color:var(--gold);}
 .about-grid p,.book-body p{line-height:1.5;}
 .ep .ep-bignum{color:var(--gold);-webkit-text-stroke:0;font-size:clamp(24px,4vw,48px);}
 .ep{grid-template-columns:100px minmax(0,1fr) 126px 50px;}
-.ep-desc{display:block;}
+.ep-body{scroll-margin-top:120px}
 .scrub{height:10px;border-radius:10px;}
 .scrub-fill{border-radius:inherit;}
 .book-teaser .bt-quote,.book-cta p{color:var(--cream);}
@@ -433,16 +433,111 @@ footer a:hover{color:var(--gold);}
   .sub-link .sl-desc{display:block;grid-column:2 / -1;grid-row:2;}
   .sub-link .sl-arrow{grid-column:3;grid-row:1;}
 }
+/* Reading and navigation */
+.nav-links a,.nav-cta{font-size:13px;letter-spacing:.07em}
+.nav-links a{font-weight:600;display:inline-flex;align-items:center;min-height:44px}
+.nav-cta{letter-spacing:0}
+.skip{position:fixed;top:8px;left:8px;z-index:99;background:var(--cream);color:var(--bg);padding:12px;transform:translateY(-150%)}
+.skip:focus{transform:none}
+.hero,.about-hero,.book-hero{padding-top:clamp(36px,4vw,60px)}
+.hero-grid,.about-hero,.book-hero{padding-bottom:clamp(36px,4vw,60px)}
+.hero-actions{margin-top:28px}
+.hero-sub{line-height:1.55}
+.stats{padding:42px 0}
+.stat .lbl{font-size:12px;letter-spacing:.1em}
+.section,.about-grid,.book-body{padding-block:clamp(44px,5vw,76px)}
+.section-head{margin-bottom:26px}
+.about-grid h3{font-size:20px;letter-spacing:0;font-weight:600}
+.about-grid p,.book-body p{line-height:1.7}
+.book-hero h1 .l1{font-size:clamp(26px,4.35vw,58px)}
+.book-teaser h2 em,.book-cta h2 em{color:var(--gold-2)}
+footer{padding:48px 0}
+footer .frame{font-size:13px;letter-spacing:.045em;line-height:2;gap:32px}
+footer .ft-brand p{font-size:14px}
+footer a{display:inline-block;min-height:30px}
+footer a:hover{text-decoration:underline;text-underline-offset:4px}
+.sub-link:hover{padding-inline:0}
+.sub-link:hover .sl-arrow{transform:none}
+.sub-link .sl-name{font-size:clamp(19px,2vw,27px)}
+/* Archive */
+.ep{padding:25px 0;gap:22px}
+.ep-title{font-size:clamp(19px,1.55vw,23px);line-height:1.32;font-weight:600;text-wrap:pretty}
+.ep-desc{font-size:15px;line-height:1.6;max-width:76ch;display:block;overflow-wrap:anywhere}
+.ep-desc.compact{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.more{font:600 14px Montserrat,system-ui,sans-serif;color:var(--gold-2);background:none;border:0;cursor:pointer;min-height:40px}
+.more:hover{text-decoration:underline;text-underline-offset:4px}
+.ep-meta{font-size:12px;letter-spacing:.04em}
+.ep-meta .dur{font-size:14px;color:var(--gold-2)}
+.ep-player{margin-top:0}
+@media(max-width:980px){
+  .nav-links{gap:16px}
+  .nav .frame{column-gap:12px}
+  .brand img{width:150px}
+  .topics li{font-size:14px;padding-inline:10px;gap:8px}
+  .ep{grid-template-columns:66px minmax(0,1fr) 108px 50px;gap:16px}
+  .sub-link{grid-template-columns:32px 1.2fr 1.6fr auto;gap:16px}
+  .stats .frame{gap:16px}
+  .stat{padding-left:12px}
+}
+@media(max-width:800px){
+  .nav-links a{font-size:12px;letter-spacing:.015em}
+  .nav-links{gap:6px}
+  .nav .frame{padding-block:5px;row-gap:0}
+  .nav-cta{padding:10px 18px}
+  .topics .frame{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ep{grid-template-columns:auto 1fr 48px;gap:12px;align-items:center}
+  .ep .ep-bignum{font-size:24px;display:flex;align-items:center;gap:6px}
+  .ep .ep-bignum small{font-size:11px;margin:0}
+  .ep-body{grid-row:2;grid-column:1/-1}
+  .ep-meta{display:flex;flex-direction:column;line-height:1.5;grid-area:1/2;font-size:11px}
+  .ep-play{grid-area:1/3;width:46px;height:46px}
+  .ep-player{grid-row:3}
+  .more{min-height:44px}
+  .sub-link{grid-template-columns:26px 1fr auto;gap:10px}
+  .sub-link .sl-desc{display:block;grid-column:2/-1;grid-row:2}
+  .sub-link .sl-arrow{grid-area:1/3}
+  .sub-link .sl-name{font-size:clamp(16px,4vw,19px);line-height:1.2}
+  .hero-title .l2{font-size:clamp(34px,11vw,56px)}
+  .book-hero h1 .l1{font-size:clamp(23px,8vw,42px)}
+  .about-grid .pull-quote,.book-quote blockquote{font-size:23px}
+  .book-teaser .frame,.book-quote,.book-cta{padding-block:44px}
+  .book-body h2,.book-teaser h2,.book-cta h2,.about-grid h2{font-size:clamp(24px,6.6vw,34px);overflow-wrap:anywhere}
+  .book-body p,.about-grid p{font-size:16px}
+  .about-grid .col-main,.bb-copy,.bh-copy,.hero-copy,.chapters{min-width:0;overflow-wrap:anywhere}
+}
+@media(max-width:520px){
+  .frame{padding-inline:clamp(16px,5vw,22px)}
+  .nav-links a{font-size:clamp(10px,3vw,12px)}
+  .hero-kicker .dim,.hero-kicker .tag{font-size:10px;letter-spacing:.08em}
+  .hero-actions,.bh-actions,.book-cta .actions{display:grid;grid-template-columns:1fr;gap:12px}
+  .btn-gold,.btn-ghost{justify-content:center;text-align:center}
+  .topics .frame{gap:8px}
+  .topics li{font-size:clamp(11px,3.2vw,14px);padding:10px 7px;gap:6px}
+  .topics img{width:20px;height:20px}
+  .stats .frame{gap:24px 12px}
+  .stat .num{font-size:clamp(27px,8vw,36px)}
+  .stat .lbl{font-size:10px}
+  .season-picker,.season-select,.season-select select{width:100%;min-width:0}
+  .picker-label{display:none}
+  .section-head{gap:16px}
+  .section-head .num-label{text-align:left}
+  .section-head .title{font-size:28px}
+  .chapters{padding:18px}
+  .chapters li .name{font-size:14px}
+  footer a{min-height:38px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 
 <header class="nav">
   <div class="frame">
     <a class="brand" href="index.html">
-      <img src="assets/mm-horizontal-dark.svg" alt="The Manager’s Matrix" width="182"/>
+      <img src="assets/mm-horizontal-dark.svg" alt="The Manager’s Matrix" width="182" height="55"/>
     </a>
     <nav class="nav-links" aria-label="Primary">
       <a href="index.html#archive">Episodes</a>
@@ -454,7 +549,7 @@ footer a:hover{color:var(--gold);}
   </div>
 </header>
 
-<main>
+<main id="main" tabindex="-1">
 
 <section class="book-hero">
   <div class="frame">
@@ -532,7 +627,7 @@ footer a:hover{color:var(--gold);}
 <footer>
   <div class="frame">
     <div class="ft-brand">
-      <div class="ft-mark"><img src="assets/mm-horizontal-dark.svg" alt="The Manager’s Matrix" width="182"/></div>
+      <div class="ft-mark"><img src="assets/mm-horizontal-dark.svg" alt="The Manager’s Matrix" width="182" height="55"/></div>
       <p>Strategy. Leadership. Performance. Impact. Short, focused leadership pieces for managers in motion. Created and produced by Bernhard Grohs. Narrated by Björn Grosso.</p>
     </div>
     <div class="col">
@@ -556,49 +651,6 @@ footer a:hover{color:var(--gold);}
 </footer>
 
 <script>
-(function(){
-  const FEED_URL = 'https://anchor.fm/s/1040d3630/podcast/rss';
-  let currentRow = null, currentAudio = null;
-  const esc = (s) => String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
-  const padEp = (n) => n ? String(n).padStart(3,'0') : '-';
-  const deDash = (s) => String(s||'').replace(/\s*\u2014\s*/g, ', ');
-  const MON = ['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];
-  const MON_LC = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
-  const fmtDate = (iso) => { if(!iso) return ''; const d=new Date(iso); if(isNaN(d))return ''; return MON[d.getMonth()]+' '+String(d.getDate()).padStart(2,'0')+', '+d.getFullYear(); };
-  const fmtMonthYear = (d) => MON_LC[d.getMonth()] + ' ' + d.getFullYear();
-  const fmtDur = (d) => { if(!d) return ''; const p=d.split(':').map(s=>parseInt(s,10)); if(p.length===3){const h=p[0],m=p[1],s=p[2]; return h===0 ? m+':'+String(s).padStart(2,'0') : h+':'+String(m).padStart(2,'0')+':'+String(s).padStart(2,'0');} return d; };
-  const cleanDesc = (raw) => !raw ? '' : raw.replace(/\s*Article Reference:\s*https?:\/\/\S+\s*/gi,'').replace(/\s+/g,' ').trim();
-  // CDATA descriptions carry HTML tags + encoded entities; parse as HTML to get clean text.
-  const htmlToText = (html) => { try { const d=new DOMParser().parseFromString(html||'','text/html'); return (d.body.textContent||'').replace(/\s+/g,' ').trim(); } catch(e){ return (html||'').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim(); } };
-  const seasonRoman = (n) => ({'1':'I','2':'II','3':'III','4':'IV','5':'V'}[String(n)] || String(n));
-  const fmtTime = (s) => { if(!isFinite(s)||s<0) return '00:00'; return String(Math.floor(s/60)).padStart(2,'0')+':'+String(Math.floor(s%60)).padStart(2,'0'); };
-  const totalMinutes = (eps) => eps.reduce((sum,e)=>{ if(!e.duration) return sum; const p=e.duration.split(':').map(Number); return sum+(p.length===3?p[0]*60+p[1]:p[0]); },0);
-
-  function stopCurrent(){ if(currentAudio) currentAudio.pause(); if(currentRow){ currentRow.classList.remove('is-open','is-playing'); const b=currentRow.querySelector('.ep-play'); if(b) b.classList.remove('playing'); } currentRow=null; currentAudio=null; }
-  function wireAudio(){
-    document.querySelectorAll('.ep').forEach((row) => {
-      const btn = row.querySelector('.ep-play'); if(!btn || btn.dataset.wired) return; btn.dataset.wired='1';
-      const src=row.dataset.audio, fill=row.querySelector('.scrub-fill'), time=row.querySelector('.ep-player .time'), scrub=row.querySelector('.scrub');
-      let audio=null;
-      const ensureAudio=()=>{ if(audio) return audio; audio=new Audio(); audio.preload='none'; audio.src=src;
-        audio.addEventListener('timeupdate',()=>{ if(audio.duration&&isFinite(audio.duration)&&fill) fill.style.width=(audio.currentTime/audio.duration*100)+'%'; if(time) time.textContent=fmtTime(audio.currentTime); });
-        audio.addEventListener('ended',()=>{ row.classList.remove('is-playing'); btn.classList.remove('playing'); });
-        audio.addEventListener('error',()=>{ if(time) time.textContent='ERROR'; }); return audio; };
-      btn.addEventListener('click',(e)=>{ e.preventDefault();
-        if(currentRow===row && currentAudio && !currentAudio.paused){ currentAudio.pause(); row.classList.remove('is-playing'); btn.classList.remove('playing'); return; }
-        if(currentRow && currentRow!==row) stopCurrent();
-        const a=ensureAudio(); row.classList.add('is-open','is-playing'); btn.classList.add('playing'); a.play().catch(()=>{}); currentRow=row; currentAudio=a; });
-      if(scrub) scrub.addEventListener('click',(e)=>{ if(!audio||!audio.duration||!isFinite(audio.duration)) return; const r=scrub.getBoundingClientRect(); const pct=Math.min(1,Math.max(0,(e.clientX-r.left)/r.width)); audio.currentTime=pct*audio.duration; });
-    });
-  }
-  function wireSeasonPicker(){
-    const sel=document.getElementById('seasonSelect'); if(!sel||sel.dataset.wired) return; sel.dataset.wired='1';
-    sel.addEventListener('change',()=>{ const v=sel.value; document.querySelectorAll('.season-group').forEach(g=>g.classList.toggle('is-active',g.dataset.season===v)); stopCurrent(); });
-  }
-  function wireLatestCta(){
-    const cta=document.getElementById('latestPlay'); if(!cta||cta.dataset.wired) return; cta.dataset.wired='1';
-    cta.addEventListener('click',(e)=>{ e.preventDefault(); const first=document.querySelector('.season-group.is-active .ep')||document.querySelector('.ep'); if(!first) return; first.scrollIntoView({behavior:'smooth',block:'center'}); setTimeout(()=>{ const b=first.querySelector('.ep-play'); if(b&&!b.classList.contains('playing')) b.click(); },500); });
-  }
   // scroll reveal
   let io=null;
   function wireReveal(){
@@ -607,70 +659,7 @@ footer a:hover{color:var(--gold);}
     document.querySelectorAll('.reveal:not(.in)').forEach(el=>io.observe(el));
   }
 
-  function parseFeed(xmlText){
-    const doc=new DOMParser().parseFromString(xmlText,'application/xml'); if(doc.querySelector('parsererror')) return null;
-    const ITUNES='http://www.itunes.com/dtds/podcast-1.0.dtd';
-    const items=Array.from(doc.querySelectorAll('item'));
-    const get=(it,tag)=>{ const el=it.querySelector(tag); return el?(el.textContent||'').trim():''; };
-    const getNS=(it,tag)=>{ const el=it.getElementsByTagNameNS(ITUNES,tag)[0]; return el?(el.textContent||'').trim():''; };
-    const eps=items.map((it)=>{ const titleRaw=get(it,'title'); const nm=titleRaw.match(/^#?\s*(\d+)\s*[-–:]?\s*(.*)$/); const num=nm?parseInt(nm[1],10):null; const title=nm?nm[2].trim():titleRaw; const enc=it.querySelector('enclosure');
-      return { num, title: deDash(title), description: deDash(htmlToText(get(it,'description'))), pubDate:get(it,'pubDate'), duration:getNS(it,'duration'), season:getNS(it,'season'), audio:enc?(enc.getAttribute('url')||''):'' }; });
-    eps.sort((a,b)=>new Date(b.pubDate)-new Date(a.pubDate)); return eps;
-  }
-  function groupBySeason(eps){
-    const tagged=eps.filter(e=>e.season); const ranges={};
-    tagged.forEach(e=>{ const t=new Date(e.pubDate).getTime(); if(!ranges[e.season]) ranges[e.season]={min:t,max:t}; ranges[e.season].min=Math.min(ranges[e.season].min,t); ranges[e.season].max=Math.max(ranges[e.season].max,t); });
-    const assign=(e)=>{ if(e.season) return e.season; const t=new Date(e.pubDate).getTime(); let best=null,bestDist=Infinity; Object.entries(ranges).forEach(([s,r])=>{ if(t>=r.min&&t<=r.max){best=s;bestDist=-1;return;} const d=Math.min(Math.abs(t-r.min),Math.abs(t-r.max)); if(d<bestDist){bestDist=d;best=s;} }); return best||'1'; };
-    const g={}; eps.forEach(e=>{ const s=assign(e); (g[s]=g[s]||[]).push(e); }); return g;
-  }
-  function renderEp(e){
-    const desc=cleanDesc(e.description);
-    return '<article class="ep reveal" data-audio="'+esc(e.audio)+'">'
-      + '<div class="ep-bignum"><small>EP</small>'+padEp(e.num)+'</div>'
-      + '<div class="ep-body"><h3 class="ep-title">'+esc(e.title)+'</h3><p class="ep-desc">'+esc(desc)+'</p></div>'
-      + '<div class="ep-meta"><span class="dur">'+esc(fmtDur(e.duration))+'</span><span>'+esc(fmtDate(e.pubDate))+'</span></div>'
-      + '<button class="ep-play" aria-label="Play episode '+padEp(e.num)+': '+esc(e.title)+'"><span class="ic-play"></span><span class="ic-pause"></span></button>'
-      + '<div class="ep-player"><div class="scrub"><div class="scrub-fill"></div></div><div class="time">00:00</div></div>'
-      + '</article>';
-  }
-  function renderSeasonGroup(s,eps,isActive){
-    const tm=totalMinutes(eps); const h=Math.floor(tm/60),m=tm%60; const totalLabel=h>0?(h+'h '+m+'m'):(m+'m');
-    const dates=eps.map(e=>new Date(e.pubDate)).sort((a,b)=>a-b); const dateRange=fmtMonthYear(dates[0])+' → '+fmtMonthYear(dates[dates.length-1]);
-    return '<div class="season-group'+(isActive?' is-active':'')+'" data-season="'+esc(s)+'">'
-      + '<div class="sg-head"><div class="sg-num"><small>SEASON</small>'+seasonRoman(s)+'</div>'
-      + '<div class="sg-meta"><div><span class="strong">'+eps.length+' episodes</span> · '+esc(totalLabel)+' total</div><div>'+esc(dateRange)+'</div></div></div>'
-      + eps.map(renderEp).join('') + '</div>';
-  }
-  function applyEpisodes(eps){
-    if(!eps||!eps.length) return;
-    const grouped=groupBySeason(eps); const keys=Object.keys(grouped).sort((a,b)=>Number(b)-Number(a)); const defaultSeason=keys[0];
-    const sel=document.getElementById('seasonSelect');
-    if(sel) sel.innerHTML=keys.map(s=>'<option value="'+esc(s)+'"'+(s===defaultSeason?' selected':'')+'>Season '+seasonRoman(s)+' · '+grouped[s].length+' episodes</option>').join('');
-    const host=document.getElementById('seasonGroups');
-    if(host){ host.innerHTML=keys.map(s=>renderSeasonGroup(s,grouped[s],s===defaultSeason)).join(''); }
-    const total=eps.length; const tm=totalMinutes(eps); const totalHours=Math.round(tm/60); const avgMin=Math.round(tm/total);
-    const setNum=(id,v)=>{ const el=document.getElementById(id); if(el) el.textContent=v; };
-    setNum('statEpisodes',String(total)); setNum('statHours','~'+totalHours+'h'); setNum('statAvg','~'+avgMin+'m');
-    const hk=document.getElementById('heroKickerCount'); if(hk) hk.textContent=total+' Episodes · ~'+totalHours+'h';
-    const latest=eps[0];
-    const le=document.getElementById('latestEyebrow'); const lt=document.getElementById('latestTitle'); const lm=document.getElementById('latestMeta');
-    if(le) le.textContent='▸ Latest · Episode '+padEp(latest.num);
-    if(lt) lt.textContent=latest.title;
-    if(lm) lm.textContent=fmtDur(latest.duration)+' · '+fmtDate(latest.pubDate);
-    wireAudio(); wireSeasonPicker(); wireReveal();
-  }
-  async function refreshFromRss(){
-    try{ const res=await fetch(FEED_URL,{cache:'no-cache'}); if(!res.ok) return; const xml=await res.text(); const eps=parseFeed(xml);
-      if(eps&&eps.length){ applyEpisodes(eps);
-        let stamp=document.getElementById('rssStamp');
-        if(!stamp){ const ftBrand=document.querySelector('footer .ft-brand'); if(ftBrand){ stamp=document.createElement('p'); stamp.id='rssStamp'; stamp.style.cssText='margin-top:14px;font-size:10px;letter-spacing:.08em;color:var(--gold);text-transform:uppercase;font-family:JetBrains Mono,monospace;'; ftBrand.appendChild(stamp); } }
-        if(stamp){ const now=new Date(); stamp.textContent='● Live from RSS · synced '+String(now.getHours()).padStart(2,'0')+':'+String(now.getMinutes()).padStart(2,'0'); }
-      }
-    }catch(err){ console.warn("[Manager's Matrix] RSS refresh failed:",err); }
-  }
-  document.addEventListener('DOMContentLoaded',()=>{ wireAudio(); wireSeasonPicker(); wireLatestCta(); wireReveal(); refreshFromRss(); });
-})();
+  wireReveal();
 </script>
-
 </body>
 </html>
